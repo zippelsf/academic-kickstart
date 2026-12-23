@@ -4,7 +4,7 @@
 title: "WFIP3"
 summary: ""
 authors: [szippel]
-tags: []
+tags: [DOE]
 categories: []
 date: 2023-10-07T15:02:09-07:00
 
@@ -39,6 +39,8 @@ url_video: ""
 #   Otherwise, set `slides = ""`.
 slides: ""
 ---
-The 3rd  Wind Forecast Improvement Project (WFIP3), sponsored by the U.S. Department of Energy, seeks to improve our understanding of the physics of the atmosphere and ocean that dictate the structure and variability of the wind resource within the Marine Atmospheric Boundary Layer (MABL).
+The 3rd Wind Forecast Improvement Project (WFIP3), sponsored by the U.S. Department of Energy, seeks to improve our understanding of the physics of the atmosphere and ocean that dictate the structure and variability of the wind resource within the Marine Atmospheric Boundary Layer (MABL).
+
+See our [deployment post](/post/wfip3-asit-deployment/) for our work at ASIT, where we collected data from Fall 2023 to late summer 2025.
 
 For more information contact the project lead: Anthony Kirincich at akirincich@whoi.edu, or check out the project's website at WHOI: https://www2.whoi.edu/site/wfip3/

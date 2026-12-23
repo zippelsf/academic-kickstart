@@ -10,7 +10,7 @@ authors:
 superuser: true
 
 # Role/position
-role: "PhD Student"
+role: "Master's Student"
 
 # Organizations/Affiliations
 organizations:
@@ -18,7 +18,7 @@ organizations:
   url: "https://ceoas.oregonstate.edu/"
 
 # Short bio (displayed in user profile at end of posts)
-bio: Eric is a first year graduate student at Oregon State University studying physical oceanography with a focus on polar processes. He is on the SASSIE program studying salinity and sea ice.
+bio: Eric was a graduate student at Oregon State University studying physical oceanography with a focus on polar processes. He worked on the SASSIE program studying salinity and sea ice.
 
 interests:
 - High-latitude processes
@@ -26,6 +26,8 @@ interests:
 
 education:
   courses:
+  - course: M.S. in Ocean, Earth, and Atmospheric Sciences
+    institution: Oregon State University
   - course: B.S. in Marine Science 
     institution: Kutztown University of Pennsylvania
     year: 2022
@@ -60,8 +62,8 @@ email: ""
 # Organizational groups that you belong to (for People widget)
 #   Set this to `[]` or comment out if you are not using People widget.  
 user_groups:
-- Lab Members
+- Alumni
 ---
 
-Eric Rojas is a new PhD student at Oregon State University working with Seth Zippel and Jenny Hutchings. Eric is working with data on the SASSIE Project to better understand salinity and sea-ice processes in polar regions. These interactions are influenced by air-sea interaction, upper ocean and ocean surface processes, as well as changes in climate. Outside the lab, he likes to play racquetball, go hiking, and read.
+Eric Rojas completed a master's degree at Oregon State University, working with Jenny Hutchings and Seth Zippel. Eric worked with data on the SASSIE Project to better understand salinity and sea-ice processes in polar regions. These interactions are influenced by air-sea interaction, upper ocean and ocean surface processes, as well as changes in climate. Outside the lab, he likes to play racquetball, go hiking, and read.
 

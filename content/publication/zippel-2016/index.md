@@ -33,5 +33,5 @@ publication_types:
 - '2'
 abstract: ''
 publication: '*Elem. Sci. Anth.*'
-doi: http://doi.org/10.12952/journal.elementa.000095
+doi: 10.12952/journal.elementa.000095
 ---

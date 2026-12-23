@@ -10,7 +10,7 @@ categories: []
 date: 2020-10-14T15:06:47-04:00
 
 # Optional external URL for project (replaces project detail page).
-external_link: "https://www.smartoceans2020.org/"
+external_link: ""
 
 # Featured image
 # To use, add an image named `featured.jpg/png` to your page's folder.
@@ -29,7 +29,7 @@ image:
 #   icon: twitter
 
 url_code: ""
-url_pdf: ""
+url_pdf: "files/smartoceans.pdf"
 url_slides: ""
 url_video: ""
 
@@ -40,3 +40,6 @@ url_video: ""
 #   Otherwise, set `slides = ""`.
 slides: ""
 ---
+Smart Oceans 2020 is a series of workshops funded through NSF's Convergence Accelerator to blue sky the future of oceans and accelerate convergent research towards societal impact.
+
+[Read the executive summary (PDF)](/files/smartoceans.pdf)

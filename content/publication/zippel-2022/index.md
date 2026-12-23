@@ -35,4 +35,5 @@ publication_types:
 - '2'
 abstract: ''
 publication: '*Geophysical Research Letters*'
+doi: 10.1029/2021GL095920
 ---

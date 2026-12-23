@@ -1,19 +1,27 @@
 ---
-title: Join Us!
-type: docs
-date: "2021-08-19T00:00:00+01:00"
+title: Join the Lab
+type: page
 draft: false
-menu:
-  example:
-    parent: Example Topic
-    weight: 1
-
-# Prev/next pager order (if `docs_section_pager` enabled in `params.toml`)
-weight: 1
+share: false
+reading_time: false
 ---
 
-In this tutorial, I'll share my top 10 tips for getting started with Academic:
+My lab welcomes interest from people who want to pursue topics in air/sea interactions, turbulence, waves, boundary layers, near-shore processes, and sea ice. To get in touch, email Seth Zippel at <span style="white-space: nowrap;">[seth.zippel@oregonstate.edu](mailto:seth.zippel@oregonstate.edu)</span>.
 
-## Tip 1
+## Graduate students
 
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis posuere tellus ac convallis placerat. Proin tincidunt magna sed ex sollicitudin condimentum. Sed ac faucibus dolor, scelerisque sollicitudin nisi. Cras purus urna, suscipit quis sapien eu, pulvinar tempor diam. Quisque risus orci, mollis id ante sit amet, gravida egestas nisl. Sed ac tempus magna. Proin in dui enim. Donec condimentum, sem id dapibus fringilla, tellus enim condimentum arcu, nec volutpat est felis vel metus. Vestibulum sit amet erat at nulla eleifend gravida.
+I'm always interested in hearing from prospective students, especially those with degrees in physics, applied math, or engineering. Other majors can be a good fit with equivalent coursework, such as physics or engineering classes beyond introductory mechanics and E&M, and math through linear algebra and differential equations. Strong analytical or programming skills and some research experience can make an application stronger. I encourage prospective students to apply for fellowships such as the [NSF Graduate Research Fellowship (GRFP)](https://www.nsf.gov/funding/initiatives/grfp/eligibility) and the [NDSEG Fellowship](https://ndseg.sysplus.com/). These fellowships give you, the prospective student, the most flexibility and choice in research program, school, and advisor. Graduate teaching assistantships (GTAs) and graduate research assistantships (GRAs) may be available, but change from year to year.
+
+Graduate students join the lab through Oregon State's [Ocean, Earth, and Atmospheric Sciences (OEAS) graduate program](https://ceoas.oregonstate.edu/ocean-earth-and-atmospheric-sciences-graduate-program). The Physical Oceanography and Atmospheric Sciences concentrations are the closest fit to my lab's work. You'll need a faculty advisor who has agreed to supervise you, so please email me before you apply.
+
+See [how to apply](https://ceoas.oregonstate.edu/how-apply) for requirements and the current deadline, which is usually in mid-December.
+
+## Undergraduate students
+
+Oregon State students can study [Oceanography or Climate Science](https://ceoas.oregonstate.edu/future-undergraduate-students) in the College of Earth, Ocean, and Atmospheric Sciences (CEOAS). Students from any two- or four-year college can apply to the CEOAS [summer research program (REU)](https://ceoas.oregonstate.edu/summer-research-internships-undergraduates), which is paid. Check that page for eligibility and whether applications are open.
+
+It is sometimes possible for undergraduates to work in the lab during the school year, depending on funding. If you're interested, please get in touch.
+
+## Postdocs
+
+I'd be happy to work with potential postdocs. Please reach out early, with your CV and a short description of your research interests, so we can look for and/or discuss funding opportunities together.

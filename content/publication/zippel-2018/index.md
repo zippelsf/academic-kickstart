@@ -34,4 +34,5 @@ publication_types:
 - '2'
 abstract: ''
 publication: '*Journal of Physical Oceanography*'
+doi: 10.1175/JPO-D-17-0122.1
 ---

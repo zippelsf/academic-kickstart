@@ -10,7 +10,7 @@ authors:
 - Seth F Zippel
 tags: []
 categories: []
-date: '2024-01-01'
+date: '2024-07-01'
 lastmod: 2024-09-09T15:14:47-07:00
 featured: false
 draft: false
@@ -34,4 +34,5 @@ publication_types:
 - '2'
 abstract: ''
 publication: '*Journal of Physical Oceanography*'
+doi: 10.1175/JPO-D-23-0193.1
 ---

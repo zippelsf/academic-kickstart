@@ -3,7 +3,7 @@
 
 title: "Sofar Collaboration"
 summary: ""
-authors: []
+authors: [szippel]
 tags: []
 categories: []
 date: 2023-10-07T15:01:58-07:00
@@ -39,4 +39,4 @@ url_video: ""
 #   Otherwise, set `slides = ""`.
 slides: ""
 ---
-I'm working with folks at Sofar Ocean to test a new iteration of Spotter buoys. An ongoing problem in air/sea interactions is global estimates of air/sea turbulent heat fluxes. These can be estimated using "bulk" algorithms with measurements of winds, sea surface temperature, air temperature, relative hummidity,  atmospheric pressure, and rain. While some of these quantities can be measured globally from space, near-surface air temperature and humidity remain a challenge. We are testing some new sensors on Spotter buoys to help address this data gap. My group will help deploy 5 new prototype Spotters in Fall 2023 at the Air Sea Interaction Tower (ASIT) south of Martha's Vineyard. We will test data from the new buoys against high-quality meterological measurements made from the tower. This location is particularly appealing due to the stable nature of this offshore research station, which allows for direct measurement of turbulent fluxes without having to deal with the motion of ships and buoys which complicates flux measurements. In addition, ASIT is cabled to shore with a steady supply of power and a fiber optic cable for data transmission so that we don't have to worry about power usage and batteries, and we are able to "talk" to the instruments in real time.
+I worked with folks at Sofar Ocean to test a new iteration of Spotter buoys. An ongoing problem in air/sea interactions is global estimates of air/sea turbulent heat fluxes. These can be estimated using "bulk" algorithms with measurements of winds, sea surface temperature, air temperature, relative humidity, atmospheric pressure, and rain. While some of these quantities can be measured globally from space, near-surface air temperature and humidity remain a challenge. We tested some new sensors on Spotter buoys to help address this data gap. My group helped [deploy 5 new prototype Spotters](/post/sofar-buoys-at-asit/) in Fall 2023 at the Air Sea Interaction Tower (ASIT) south of Martha's Vineyard. We tested data from the new buoys against high-quality meteorological measurements made from the tower. This location is particularly appealing due to the stable nature of this offshore research station, which allows for direct measurement of turbulent fluxes without having to deal with the motion of ships and buoys which complicates flux measurements. In addition, ASIT is cabled to shore with a steady supply of power and a fiber optic cable for data transmission so that we don't have to worry about power usage and batteries, and we are able to "talk" to the instruments in real time.
